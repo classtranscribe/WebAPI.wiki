@@ -14,4 +14,4 @@ Creating a file in the backend is a three step process:
 
 If a new file is provided with the contents already in it (such as when a user uploads a video or an image), then only step 3 is required.
 
-Currently, all existing Courses and CourseOfferings do not have the computed `FilePath` fields, so in the PR for implementing these changes I will include a script in the DB migration for computing these values for all existing Courses and CourseOfferings.
+Currently, all existing Courses and CourseOfferings do not have the computed `FilePath` fields, so I will include a new endpoint in the Admin Controller (`/api/Admin/GenerateFilePaths`) for computing these values for all existing Courses and CourseOfferings that currently do not have a FilePath set.
