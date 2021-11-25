@@ -10,7 +10,7 @@ When the `FilePath` values are computed during Course and CourseOffering creatio
 Creating a file in the backend is a three step process:
 1. Call the `GetTmpFile` function in `CommonUtils.cs` to create a temporary file.
 2. Write the contents of the desired file to the new temp file.
-3. Call the `GetNewFileRecordAsync` function in `FileRecord.cs`, which will move the temp file to a new file that will be placed in a subdirectory based on the Course and CourseOffering that it is related to. A valid CourseOffering **must** be passed in to this function.
+3. Call the `GetNewFileRecordAsync` function in `FileRecord.cs`, which will move the temp file to a new file that will be placed in a subdirectory based on the Course and CourseOffering that it is related to. A valid CourseOffering **must** be passed in to this function. You can use the `CommonUtils.GetRelatedCourseOffering` helper method to find a given entity's related CourseOffering.
 
 If a new file is provided with the contents already in it (such as when a user uploads a video or an image), then only step 3 is required.
 
