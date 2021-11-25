@@ -8,7 +8,7 @@ When a Course or CourseOffering is created, a new string called `FilePath` will 
 When the `FilePath` values are computed during Course and CourseOffering creation, we will create the directories on the filesystem at this time so we will not have to check for existence of the directories at later times. Additionally, this will allow us to check for any collisions in the directory names.
 
 Creating a file in the backend is a three step process:
-1. Call the `GetTmpFile` function in `CommonUtils.cs` to create a temporary file in the "temp" folder.
+1. Call the `GetTmpFile` function in `CommonUtils.cs` to create a temporary file.
 2. Write the contents of the file to the new temp file.
 3. Call the `GetNewFileRecordAsync` function in `FileRecord.cs`, which will move the temp file to a new file that will be placed in a subdirectory based on the Course and CourseOffering that it is related to. A valid CourseOffering **must** be passed in to this function.
 
